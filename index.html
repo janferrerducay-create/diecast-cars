@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diecast World | Collect & Enjoy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a5f7a',
+                        secondary: '#f2994a',
+                        dark: '#2d3436',
+                        light: '#f8f9fa'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .scroll-smooth {
+                scroll-behavior: smooth;
+            }
+            .card-hover {
+                @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+            }
+        }
+    </style>
+</head>
+<body class="bg-light text-dark scroll-smooth">
+
+    <!-- Navigation -->
+    <nav class="bg-primary text-white fixed w-full z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fa fa-car fa-2x text-secondary"></i>
+                <h1 class="text-xl font-bold">Diecast World</h1>
+            </div>
+            <div class="hidden md:flex gap-8">
+                <a href="#home" class="hover:text-secondary transition-colors">Home</a>
+                <a href="#gallery" class="hover:text-secondary transition-colors">Gallery</a>
+                <a href="#about" class="hover:text-secondary transition-colors">About</a>
+                <a href="#contact" class="hover:text-secondary transition-colors">Contact</a>
+            </div>
+            <button class="md:hidden text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-28 pb-16 bg-gradient-to-br from-primary/10 to-secondary/10">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+            <div class="order-2 md:order-1">
+                <h2 class="text-[clamp(2.2rem,4vw,3.5rem)] font-bold leading-tight mb-4">
+                    The Ultimate <span class="text-primary">Diecast Car</span> Collection Hub
+                </h2>
+                <p class="text-lg mb-6 text-gray-700">
+                    Discover, collect, and admire detailed scale models from classic vintage to modern supercars. For enthusiasts, collectors, and hobbyists.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#gallery" class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                        View Gallery
+                    </a>
+                    <a href="#about" class="border-2 border-primary text-primary hover:bg-primary/5 px-6 py-3 rounded-lg font-semibold transition-colors">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 relative">
+                <img src="https://picsum.photos/id/133/800/500" alt="Diecast cars collection" class="rounded-2xl shadow-2xl w-full h-auto object-cover">
+                <div class="absolute -bottom-5 -right-5 bg-white p-3 rounded-lg shadow-lg hidden sm:block">
+                    <p class="font-bold text-primary">1:18 • 1:24 • 1:43</p>
+                    <p class="text-sm text-gray-600">Premium Scale Models</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-2">Featured Collection</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Handpicked models from our archive — from rare classics to modern legends.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow card-hover">
+                    <img src="https://picsum.photos/id/134/600/400" alt="Vintage Ford Mustang" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">1967 Ford Mustang GT</h3>
+                        <p class="text-gray-600 text-sm mb-2">Scale: 1:18 • Brand: Maisto</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-primary">$89.99</span>
+                            <button class="text-secondary hover:text-primary transition-colors">
+                                <i class="fa fa-heart-o"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow card-hover">
+                    <img src="https://picsum.photos/id/135/600/400" alt="Porsche 911 GT3" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Porsche 911 GT3 RS</h3>
+                        <p class="text-gray-600 text-sm mb-2">Scale: 1:24 • Brand: Autoart</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-primary">$129.99</span>
+                            <button class="text-secondary hover:text-primary transition-colors">
+                                <i class="fa fa-heart-o"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow card-hover">
+                    <img src="https://picsum.photos/id/136/600/400" alt="Chevrolet Camaro" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">2020 Chevrolet Camaro</h3>
+                        <p class="text-gray-600 text-sm mb-2">Scale: 1:43 • Brand: Hot Wheels Elite</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-primary">$49.99</span>
+                            <button class="text-secondary hover:text-primary transition-colors">
+                                <i class="fa fa-heart-o"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow card-hover">
+                    <img src="https://picsum.photos/id/137/600/400" alt="Mercedes-Benz 300SL" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <h3 class="font-bold text-lg mb-1">Mercedes-Benz 300SL</h3>
+                        <p class="text-gray-600 text-sm mb-2">Scale: 1:18 • Brand: Kyosho</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-bold text-primary">$149.99</span>
+                            <button class="text-secondary hover:text-primary transition-colors">
+                                <i class="fa fa-heart-o"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+            <div>
+                <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4">About Diecast World</h2>
+                <p class="mb-4 text-gray-700 leading-relaxed">
+                    Founded in 2010, we are passionate collectors and curators of high-quality diecast model cars. What started as a personal hobby has grown into a community hub for enthusiasts worldwide.
+                </p>
+                <p class="mb-6 text-gray-700 leading-relaxed">
+                    We stock models from top brands — Autoart, Maisto, Kyosho, Hot Wheels, and more — covering every era from vintage classics to modern hypercars. Every piece is hand-selected for detail, accuracy, and collectibility.
+                </p>
+                <ul class="space-y-2 mb-6">
+                    <li class="flex items-center gap-2"><i class="fa fa-check-circle text-secondary"></i> Authentic licensed models</li>
+                    <li class="flex items-center gap-2"><i class="fa fa-check-circle text-secondary"></i> Multiple scale sizes available</li>
+                    <li class="flex items-center gap-2"><i class="fa fa-check-circle text-secondary"></i> Worldwide shipping</li>
+                    <li class="flex items-center gap-2"><i class="fa fa-check-circle text-secondary"></i> Collector’s guides & resources</li>
+                </ul>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <img src="https://picsum.photos/id/138/400/400" alt="Collection display" class="rounded-xl shadow-lg">
+                <img src="https://picsum.photos/id/139/400/400" alt="Detail shot" class="rounded-xl shadow-lg mt-8">
+                <img src="https://picsum.photos/id/140/400/400" alt="Packaging" class="rounded-xl shadow-lg">
+                <img src="https://picsum.photos/id/141/400/400" alt="Models on shelf" class="rounded-xl shadow-lg mt-8">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="text-center mb-10">
+                <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-2">Get In Touch</h2>
+                <p class="text-gray-600">Have questions about our models, or want to sell or trade? Reach out to us!</p>
+            </div>
+
+            <form class="grid md:grid-cols-2 gap-6">
+                <div>
+                    <label class="block mb-2 text-sm font-medium">Name</label>
+                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                </div>
+                <div>
+                    <label class="block mb-2 text-sm font-medium">Email</label>
+                    <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block mb-2 text-sm font-medium">Subject</label>
+                    <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block mb-2 text-sm font-medium">Message</label>
+                    <textarea rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                </div>
+                <div class="md:col-span-2 text-center">
+                    <button type="submit" class="bg-primary hover:bg-primary/90 text-white px-8 py-3 rounded-lg font-semibold transition-colors">
+                        Send Message
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-10">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-2 mb-4">
+                        <i class="fa fa-car fa-2x text-secondary"></i>
+                        <h3 class="text-xl font-bold">Diecast World</h3>
+                    </div>
+                    <p class="text-gray-400 max-w-md">
+                        Your trusted source for premium diecast model cars. Celebrating the art of automotive miniatures since 2010.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-secondary">Home</a></li>
+                        <li><a href="#gallery" class="hover:text-secondary">Gallery</a></li>
+                        <li><a href="#about" class="hover:text-secondary">About</a></li>
+                        <li><a href="#contact" class="hover:text-secondary">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 text-lg">Connect</h4>
+                    <div class="flex gap-4 mb-4">
+                        <a href="#" class="w-9 h-9 rounded-full bg-gray-700 hover:bg-secondary flex items-center justify-center transition-colors"><i class="fa fa-facebook"></i></a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-gray-700 hover:bg-secondary flex items-center justify-center transition-colors"><i class="fa fa-instagram"></i></a>
+                        <a href="#" class="w-9 h-9 rounded-full bg-gray-700 hover:bg-secondary flex items-center justify-center transition-colors"><i class="fa fa-youtube-play"></i></a>
+                    </div>
+                    <p class="text-gray-400">contact@diecastworld.com</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center text-gray-500 text-sm">
+                <p>© 2026 Diecast World. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
